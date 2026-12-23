@@ -8,7 +8,7 @@ I'm an aspiring **AI / Machine Learning Engineer** interested in developing inte
 - ❓ Feel free to connect or discuss anything related to **AI, ML, and Deep Learning**
 - ⚡ Fun fact: I prefer **TABS** over **SPACES**
 
-📫 **Email:** [kasra.askari.ai@gmail.com](mailto:kasra.askari.ai@gmail.com)
+<!-- 📫 **Email:** [kasra.askari.ai@gmail.com](mailto:kasra.askari.ai@gmail.com) -->
 
 
 <br/>  

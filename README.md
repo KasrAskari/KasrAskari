@@ -1,14 +1,14 @@
-### Passionate about building Intelligent Systems that make Data Meaningful and Impactful💡🖥️  
+### Building Intelligent Systems through Machine Learning & AI 💡
 
-- 🔬 I’m currently researching on ***Age-Related Macular Degeneration (AMD)***
-<!--
-- 🌱 I’m currently learning *Neural Networks & Deep Learning*
-  -->
-- ❓ Ask me about anything related to **ML** and **DL**  
+I'm an aspiring **AI / Machine Learning Engineer** interested in developing intelligent systems and turning data into meaningful solutions.
 
-- ⚡ Fun fact: I use **TABs** over **SPACEs**
- 
-- 📫 <a href="mailto:kasra.askari.ai@gmail.com">kasra.askari.ai@gmail.com</a>
+- 🔬 Currently exploring **Machine Learning, Deep Learning, and AI Research**
+- 🧠 Interested in **Neural Networks, Computer Vision, and NLP**
+- ⚙️ Building practical ML systems with **Python, Scikit-learn, TensorFlow, and PyTorch**
+- ❓ Feel free to connect or discuss anything related to **AI, ML, and Deep Learning**
+- ⚡ Fun fact: I prefer **TABS** over **SPACES**
+
+📫 **Email:** [kasra.askari.ai@gmail.com](mailto:kasra.askari.ai@gmail.com)
 
 
 <br/>  
